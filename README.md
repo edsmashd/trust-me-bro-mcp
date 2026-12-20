@@ -18,3 +18,7 @@ Point any MCP client at:
 ## This repo
 
 Packaging and metadata only. The live server is remote; product source stays private.
+
+## License
+
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).
